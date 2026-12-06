@@ -20,6 +20,7 @@ SPIKE-ENCODER-CHARACTERISER — repository foundation
 
 - Add repository validation tools, dedicated tests, native policy rendering and workflow definitions for qualification.
 - Define source-owned encoder, continuous-stimulus and complete-grid boundaries without implementing or qualifying a characterisation runtime.
+- The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The dependency receipt records what moved, and every pinned digest follows the changed files.
 
 ### Changed
 
