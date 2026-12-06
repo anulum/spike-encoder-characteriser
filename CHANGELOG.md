@@ -23,4 +23,5 @@ SPIKE-ENCODER-CHARACTERISER — repository foundation
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Encoder Characteriser", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves markdown to 3.11.3, pre-commit to 4.7.0, pytest to 9.2.0, uv to 0.13.10 and zizmor to 1.32.0; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5; CI installs uv 0.13.10, the locked version. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
