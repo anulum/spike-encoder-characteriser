@@ -20,6 +20,7 @@ SPIKE-ENCODER-CHARACTERISER — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/spike-encoder-characteriser)](https://api.reuse.software/info/github.com/anulum/spike-encoder-characteriser)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17643/badge)](https://www.bestpractices.dev/projects/17643)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989234.svg)](https://doi.org/10.5281/zenodo.24989234)
 
 Spike Encoder Characteriser is being built to measure reconstruction quality, spike cost and latency for source-pinned sensor-to-spike encoders. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed characterisation package, executable encoder runner, public characterisation command or measured characterisation result.
 
@@ -43,7 +44,7 @@ Use the exact development environment in [Contributing](CONTRIBUTING.md). Named 
 
 ## Documentation and support
 
-[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's scope. No hosted service, package release, DOI, hardware timing or performance advantage is claimed.
+[Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff) describe this checkout's scope. No hosted service, package release, hardware timing or performance advantage is claimed.
 
 ## Licence
 
