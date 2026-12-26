@@ -2,10 +2,10 @@
   "format": "spike-encoder-characteriser.development-dependency-provenance.v1",
   "graph_validation": {
     "all_active_constraints_satisfied": true,
-    "direct_count": 29,
-    "installed_count": 109,
+    "direct_count": 30,
+    "installed_count": 110,
     "method": "Independent packaging requirement/marker evaluation, fixed-point extra closure and version checks from direct inputs.",
-    "reachable_count": 109
+    "reachable_count": 110
   },
   "packages": [
     {
@@ -3277,6 +3277,29 @@
     {
       "active_dependencies": [],
       "active_extras": [],
+      "installed_metadata_path": "shellcheck_py-0.12.0.1.dist-info/METADATA",
+      "installed_metadata_sha256": "119df9202a04b5ec37d48ec7f99b9ca72b99b959d949f29af33a001a6d0c3f03",
+      "licence_classifiers": [],
+      "licence_expression": null,
+      "licence_label": "MIT",
+      "name": "shellcheck-py",
+      "purpose": "Required by the selected active development graph.",
+      "requires_dist": [],
+      "requires_python": ">=3.11",
+      "role": "direct",
+      "source_artifact": {
+        "bytes": 2003159,
+        "filename": "shellcheck_py-0.12.0.1-py2.py3-none-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl",
+        "kind": "bdist_wheel",
+        "sha256": "31ffd1104e3855bcb4801325d499bc132128830dd45d32cb867885123b9aa0ef",
+        "url": "https://files.pythonhosted.org/packages/6b/8d/0c0c76099befb65cc242dd437d7cc35f6ce0de48b9503623b1472f96eb27/shellcheck_py-0.12.0.1-py2.py3-none-manylinux1_x86_64.manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_5_x86_64.whl"
+      },
+      "source_metadata_observation_sha256": "40dedde0005428132e8b506a025e6fdeac5a729825746a8dcd0df8ed7d29a7c1",
+      "version": "0.12.0.1"
+    },
+    {
+      "active_dependencies": [],
+      "active_extras": [],
       "installed_metadata_path": "six-1.17.0.dist-info/METADATA",
       "installed_metadata_sha256": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468",
       "licence_classifiers": [
@@ -3890,22 +3913,22 @@
     ],
     "file_sha256": {
       ".github/dependabot.yml": "eb883c90ea4de692708a0cb193e332cd8cba5884eb69649f6ea0ed3227002e0a",
-      ".github/workflows/ci.yml": "96d14d29cc17554b222d4e42c3a1216d93a34636eed2360fa1e11780057e06ec",
-      ".github/workflows/codeql.yml": "2a2beb80ed7af94ce81fe2bbb13b9b247ed737669833b22b6ae5f8c2b5e6816a",
-      ".github/workflows/docs.yml": "12fcec44762ad4d4bc60b9504088f8d3a673ca4064e866014f2961b5b0475aed",
-      ".github/workflows/pre-commit.yml": "bc8c2c7fa50fdb3117cde183352e38595c3e60f5180e52ef836fca3eb9a36071",
-      ".github/workflows/sbom.yml": "2de27fdc85df620843ac77c47b4cebb224d1fe8d258faa8d4d54ffdfdd87015f",
-      ".github/workflows/scorecard.yml": "f4f513be61a23428243cf9f384638bc22ca9b27dedb790d2c410b7e7bb785674",
-      ".github/workflows/security-audit.yml": "029db53434932441d5392a986d5f14d1a57f6d7841cac3143155b44ae68549ab",
-      ".pre-commit-config.yaml": "bf3a03566f9e21ad8a7abb7dfbcafc10766b45fc4c9323cbb822b32167797004",
-      "Makefile": "600e4bf0531d8f3a6dcf04dfac3e55c5714618a18d0e4170e6fa502c24bba1b6",
+      ".github/workflows/ci.yml": "95607679f57d08aaa9e37caefc8f834b9c30423b66ab99eddd9d9a084552063b",
+      ".github/workflows/codeql.yml": "2bc59596751626498f5aae0b350005aeb4dcdc05e01c334b868775f9eaf9266a",
+      ".github/workflows/docs.yml": "1bc084465ee68ed2d48f84c18afe11a245b09e609bf8e0c9d202441b8e075cde",
+      ".github/workflows/pre-commit.yml": "695a5400fefd4dec984eb1f23ee7fe0205542e8a194f9a4dfa9b36918045152b",
+      ".github/workflows/sbom.yml": "52b33e5a6193e0368e71d14e15cfec2a959d64c6cdc4100a29a1fe4cf460fec3",
+      ".github/workflows/scorecard.yml": "3e6ff95db3590f733a0f613e225d9d8cb5edff6215aefd083e7f5fbbab725c44",
+      ".github/workflows/security-audit.yml": "b5fa90f0aa9f1d736c4af5fe184bc9a0c76d1ecc612e4dd900b15b7256de6be8",
+      ".pre-commit-config.yaml": "e4b1040bdc5556b356c95bb7ab8c2bcdb6a040709a7a2c63f601a78c95602340",
+      "Makefile": "bc076da4055c89ed4305376f97f1c127c503bfe0a09c577837dc4151cd37a079",
       "native-tool-provenance.json": "d76eff9b9ad488b08ed958d13f55f3da422841dfc82024eace8522786c394613",
       "pyproject.toml": "cfb5b1dd0c415668091cffa014c0f7262180bba2b02f456abe6a4935845bf16a",
-      "requirements-dev.in": "d58541a756488dc0b63ca0407421d0a32969fddf8aedc1b2482600f13fe36817",
-      "requirements-dev.txt": "8a52b56173244dca5abb084f0518289989cedd30e049c92cf4b19bab95e85e0d",
+      "requirements-dev.in": "2fdcd7aaaac0d7fc663eb4c337cff13b07c39db32b52e03f0658b2ebcce33f83",
+      "requirements-dev.txt": "781d0d0fdf6130031de82a5ee8ee601d9685df4b133937102ff1ecb04b2ef536",
       "requirements-rejection.in": "6f9245d485f173b5fbf28051f5b1aa281af70bf783a72d96fe446fb00516ad4d",
       "requirements-rejection.txt": "ea912142fb0cfd56f141de67c02407bb29b144d4b11166dbc8df805b0737c0a3",
-      "workflow-provenance.json": "68f117dbd75b56709525f965321f52a7972c5cedbda231d7da498ce1a463ceb6"
+      "workflow-provenance.json": "3b9fca2a72f006c7dd8a172aa8b154ed7f5d425ad79c495355cabf1bcdfebbb8"
     },
     "installed_metadata_sha256": {
       "arrow-1.4.0.dist-info/METADATA": "36407a40cd6a7f3147f8c8ab802d516fb4c152d7e2aabab52718ff3407a1706d",
@@ -4016,7 +4039,8 @@
       "rumdl-0.4.4.dist-info/METADATA": "8ee27daeb252802f165e0957045a325b7ed4a35855e6d766b7a883f91cfe83bd",
       "taplo-0.9.3.dist-info/METADATA": "c9b24626dab9e640b4139466db2314e2c57cccd488cc782de0b94eba47ad61c0",
       "typos-1.53.0.dist-info/METADATA": "59bb507b2071bc2882ebc4ffcd51963831348fed2f8968835b8395e4a4f37eef",
-      "yamllint-1.38.0.dist-info/METADATA": "f13f5614251abcf75c30beb59c5104ae137b50acc026f8e59ccbd3550ace7a9e"
+      "yamllint-1.38.0.dist-info/METADATA": "f13f5614251abcf75c30beb59c5104ae137b50acc026f8e59ccbd3550ace7a9e",
+      "shellcheck_py-0.12.0.1.dist-info/METADATA": "119df9202a04b5ec37d48ec7f99b9ca72b99b959d949f29af33a001a6d0c3f03"
     }
   },
   "source_observation": "Official source-artifact identities retained from the selected graph; every artifact hash occurs in the actual development lock."

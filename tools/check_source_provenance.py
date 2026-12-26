@@ -93,7 +93,7 @@ SELECTED_ORIGINALS = {
     "docs/assets/spike-encoder-characteriser_header.png": "8f7886eccd6bd643c68030818f1c824d31357ad70d80ec820bf2640f342926e1",
 }
 COMMENT_SUFFIXES = frozenset(
-    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".txt"}
+    {".py", ".md", ".yml", ".yaml", ".toml", ".cff", ".in", ".ini", ".sh", ".txt"}
 )
 COMMENT_NAMES = frozenset(
     {".editorconfig", ".gitattributes", ".gitignore", "Makefile", "CODEOWNERS"}
