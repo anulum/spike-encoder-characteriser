@@ -16,7 +16,7 @@ Encoder choice requires matched continuous inputs, complete record populations, 
 
 ## Decision
 
-Spike Encoder Characteriser owns admission, source adapters, complete sweep orchestration, independent reconstruction/probe analysis and comparable reports. It imports actual encoders from SC-NeuroCore. Common evidence and spike-log serialization come from separately installed owning providers; algorithms and wire semantics are not vendored or reinvented here.
+Spike Encoder Characteriser owns admission, source adapters, complete sweep orchestration, independent reconstruction/probe analysis and comparable reports. It imports actual encoders from SC-NeuroCore. Common evidence and spike-log serialisation come from separately installed owning providers; algorithms and wire semantics are not vendored or reinvented here.
 
 ## Consequences
 
