@@ -51,3 +51,5 @@ SPIKE-ENCODER-CHARACTERISER — repository foundation
 - The dependency chain is up to date: the development lock moves markdown to 3.11.5. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock adds conventional-pre-commit 4.5.0, rumdl 0.4.4, taplo 0.9.3, typos 1.53.0 and yamllint 1.38.0. The dependency receipt records what moved, and every pinned digest follows the changed files.
 - The dependency chain is up to date: the development lock adds shellcheck-py 0.12.0.1. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+
+<!-- releases -->

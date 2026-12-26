@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/spike-encoder-characteriser/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "c60241eba18f4c59bd4f0c38691993ddaf6687751a9e580e9b47f261017e7062",
-    "tools/documentation_hooks.py": "bade5e91200ed810553ecd7ebe555dd3e3ddb4a804db30e0b6bd24573ea09dca",
+    "mkdocs.yml": "895a585ad900d83bd8ec31f754a6bef860deb92c2e771cd521cc65687e032bd9",
+    "tools/documentation_hooks.py": "9481ce243a4822978c0aedb1510cdbb0cbf1372c04f2cd3cbf4ac571ed6ee134",
     "CITATION.cff": "7ca9dcac07d2ff6f17afe3cfe7eee3a0ba74dfd9262c9501b039434a945da068",
     ".zenodo.json": "b1a3905819b9ac852c3b366c79eb8bbe4a254a998752620d7814b8e710b4220b",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
