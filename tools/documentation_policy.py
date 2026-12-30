@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/spike-encoder-characteriser/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "895a585ad900d83bd8ec31f754a6bef860deb92c2e771cd521cc65687e032bd9",
-    "tools/documentation_hooks.py": "9481ce243a4822978c0aedb1510cdbb0cbf1372c04f2cd3cbf4ac571ed6ee134",
+    "tools/documentation_hooks.py": "cd6355f4a92fc9f47bbc05e0abab34439161c46a82778531e4f29b09af7ffa5f",
     "CITATION.cff": "7ca9dcac07d2ff6f17afe3cfe7eee3a0ba74dfd9262c9501b039434a945da068",
     ".zenodo.json": "b1a3905819b9ac852c3b366c79eb8bbe4a254a998752620d7814b8e710b4220b",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
