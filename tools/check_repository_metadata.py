@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SPIKE-ENCODER-CHARACTERISER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/spike-encoder-characteriser"
-LOCK_SHA256 = "5a1c6bdea7fe67fe01f338ea67a24663d6b91b7044448f0dd3e16b97f1987583"
+LOCK_SHA256 = "e9a3a77f3171062fe24264d7ad095462432da82e02c0d400b6c274f89e01a889"
 MAX_INPUT_BYTES = 1_048_576
 
 
