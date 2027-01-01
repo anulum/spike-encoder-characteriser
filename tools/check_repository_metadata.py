@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SPIKE-ENCODER-CHARACTERISER — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SPIKE-ENCODER-CHARACTERISER"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/spike-encoder-characteriser"
-LOCK_SHA256 = "e9a3a77f3171062fe24264d7ad095462432da82e02c0d400b6c274f89e01a889"
+LOCK_SHA256 = "ad5ac91ebb9ba289dd46e89eb68f21c876b157f30f8974527ab6bfd3b9b0d986"
 MAX_INPUT_BYTES = 1_048_576
 
 

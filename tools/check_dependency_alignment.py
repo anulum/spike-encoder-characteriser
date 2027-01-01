@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SPIKE-ENCODER-CHARACTERISER — development dependency alignment
@@ -22,7 +22,7 @@ from typing import TextIO, TypedDict, cast
 
 from bootstrap_native_tools import bootstrap_native_tools
 
-PROVENANCE_SHA256 = "4ba5f5d6ceb291406cfddfa55f24e774b61602c4cb35c91ed8ed6593dc46105c"
+PROVENANCE_SHA256 = "ff2e4d77fda0b0a4b90c05ecd6633f52c96734fa8647e9b9b315adfd43ab6ba9"
 MAX_INPUT_BYTES = 2_097_152
 
 
